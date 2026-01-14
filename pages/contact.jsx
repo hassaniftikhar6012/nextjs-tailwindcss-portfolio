@@ -6,7 +6,7 @@ import PagesMetaHead from '../components/PagesMetaHead';
 function contact() {
 	return (
 		<div>
-			<PagesMetaHead title="Contact Me" />
+			<PagesMetaHead title="Contact" />
 
 			<motion.div
 				initial={{ opacity: 0 }}

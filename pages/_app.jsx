@@ -17,3 +17,7 @@ function MyApp({ Component, pageProps }) {
 }
 
 export default MyApp;
+export const metadata = {
+  title: "Hassan Iftikhar | VR Developer",
+  description: "VR Developer & Senior Unity Game Engineer",
+};
